@@ -1,3 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+
+
+
+:root{
+
+    --fonte01: Verdana, Geneva, Tahoma, sans-serif;
+    --fonte02: "Passion One", sans-serif;
+    --fonte03: "Caveat", cursive;
+
+}
+
+
 *{
     margin: 0px;
     padding: 0px;
@@ -6,20 +20,26 @@
     html,body{
         min-height: 100vh;
         background-color: darkgray;
+        font-family: var(--fonte01);
     }
 
     header{
         background-color: black;
         color: white;
         text-align: center;
+        
     }
     header h1{
         padding-top: 50px;
         font-variant: small-caps;
+        font-family: var(--fonte02);
+        font-size: 8vh;
     }
 
     header p{
         padding-bottom: 50px;
+        font-family: var(--fonte03);
+        font-size: 4vh;
     }
     a{
         color: white;
@@ -37,7 +57,16 @@
         padding-bottom: 10vh;
         line-height: 2em;
         padding-left: 30px;
+        font-family: var(--fonte03);
+        font-size: 3.5vh;
+        font-weight: bold;
+        
 
+    }
+
+    section p{
+        padding-bottom: 2em;
+        padding-left: 1em;
     }
 
     section.normal{
@@ -47,12 +76,29 @@
     }
 
     section.imagem{
-        background-color: rgb(62, 60, 60);
-        color: white
+        background-color: rgb(35, 32, 32);
+        color: white;
+        box-shadow: inset 6px 6px 13px 0px black;
+        background-attachment: fixed;
+
+    
     }
     section.imagem p{
         width: 400px;
-        background-color: black;
+        background-color: rgba(11, 10, 10, 0.546);
+        text-shadow: 2px 2px black;
+    }
+
+    section#img01{
+        background-image: url(imagens/background001.jpg);
+        background-position: right center;
+        background-size: cover;
+
+    }
+
+    section#img02{
+        background-image: url(imagens/background002.jpg);
+        background-size: cover;
     }
 
     footer{
